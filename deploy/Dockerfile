@@ -2,7 +2,7 @@
 # Description: Supports both stdio and HTTP transport modes.
 
 # python:3.11.18-slim-bookworm, digest read from Docker Hub 2026-11-13
-FROM python:3.11.18-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1 AS builder
+FROM python:3.11.18-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254 AS builder
 
 WORKDIR /app
 
@@ -21,7 +21,7 @@ RUN uv export --no-dev --extra http --frozen --no-emit-project --format requirem
     && uv build --wheel
 
 # python:3.11.18-slim-bookworm, digest read from Docker Hub 2026-11-13
-FROM python:3.11.18-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+FROM python:3.11.18-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
 
 WORKDIR /app
 
